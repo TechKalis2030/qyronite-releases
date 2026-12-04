@@ -5,7 +5,7 @@ Download the Windows x64 ZIP for the program you want, extract it, and run the f
 | Program | ZIP | Run after extraction |
 | --- | --- | --- |
 | Node 1.1.0 | [Download ZIP](https://github.com/TechKalis2030/qyronite-releases/releases/download/node-v1.1.0/Qyronite-Node-1.1.0-win-x64.zip) | `Start-QyroniteNode.cmd` |
-| Wallet 1.4.0 | [Download ZIP](https://github.com/TechKalis2030/qyronite-releases/releases/download/wallet-v1.4.0/Qyronite-Wallet-1.4.0-win-x64.zip) | `Qyronite-Wallet.exe` |
+| Wallet 1.4.1 | [Download ZIP](https://github.com/TechKalis2030/qyronite-releases/releases/download/wallet-v1.4.1/Qyronite-Wallet-1.4.1-win-x64.zip) | `Qyronite-Wallet.exe` |
 | Miner 1.2.0 | [Download ZIP](https://github.com/TechKalis2030/qyronite-releases/releases/download/miner-v1.2.0/Qyronite-Miner-1.2.0-win-x64.zip) | `Start-QyroniteMiner.cmd` |
 
 Each release includes a `.sha256` file. You can check a downloaded ZIP with `Get-FileHash -Algorithm SHA256` in PowerShell.
